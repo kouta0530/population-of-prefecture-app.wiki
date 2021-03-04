@@ -6,6 +6,9 @@ export default interface Prefecture {
   prefName: string;
 }
 ```
+# 説明
+都道府県一覧を取得するときなどに使われるパラメータ  
+
 
 |プロパティ|説明|
 |---|---|
