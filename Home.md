@@ -20,3 +20,4 @@ Welcome to the population-of-prefecture-app wiki!
     * [PrefectureCheckBoxes](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefectureCheckBoxes)
     * [PrefectureHeader](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefectureHeader)
     * [PrefectureLabel](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefectureLabel)
+  * [RESAS APIについて](https://github.com/kouta0530/population-of-prefecture-app/wiki/RESAS-API%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
