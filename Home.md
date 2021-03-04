@@ -8,7 +8,7 @@ Welcome to the population-of-prefecture-app wiki!
     * [getPrefecturePopulationComposition](https://github.com/kouta0530/population-of-prefecture-app/wiki/getPrefecturePopulationComposition)
   * /models
     * [Prefecture](https://github.com/kouta0530/population-of-prefecture-app/wiki/Prefecture)
-    * [PrefecturePopulation](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationPopulation)
+    * [PrefecturePopulation](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulation)
     * [PrefecturePopulationChartData](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationChartData)
     * [PrefecturePopulationChartDataset](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationChartDataset)
     * [PrefecturePopulationComposition](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationComposition)
