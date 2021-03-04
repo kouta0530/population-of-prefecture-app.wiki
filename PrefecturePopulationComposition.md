@@ -1,7 +1,7 @@
-@/models/PrefecturePopulationComposition.ts
+@/models/PrefecturePopulation.ts
 
 ```
-export default interface PrefecturePopulationComposition {
+export default interface PrefecturePopulation {
   year: number;
   value: number;
 }
