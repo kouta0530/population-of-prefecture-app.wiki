@@ -12,3 +12,4 @@ Welcome to the population-of-prefecture-app wiki!
     * [PrefecturePopulationChartData](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationChartData)
     * [PrefecturePopulationChartDataset](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationChartDataset)
     * [PrefecturePopulationComposition](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefecturePopulationComposition)
+    * [PrefectureCheckBoxParameter](https://github.com/kouta0530/population-of-prefecture-app/wiki/PrefectureCheckBoxParameter)
